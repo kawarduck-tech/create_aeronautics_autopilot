@@ -1,3 +1,4 @@
+[🇬🇧 English Documentation](README_EN.md)
 # ✈️ FMS V15.21 — Автопилот и система управления полётом для CC: Tweaked
 
 Бортовой полетный контроллер (Flight Management System) на языке Lua для Minecraft (**ComputerCraft / CC: Tweaked** + **Valkyrien Skies / Clockwork / Create**). 
