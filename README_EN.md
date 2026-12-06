@@ -1,4 +1,5 @@
-Here is an English translation of the README:
+[🇷🇺 Русская документация](README.md)
+
 
 ---
 
